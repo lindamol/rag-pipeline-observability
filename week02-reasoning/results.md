@@ -98,7 +98,7 @@ REFLECTION:
 
 Zero-Shot Chain-of-Thought prompting gave the largest accuracy boost in my experiment. The baseline version failed to get 10% accuracy as it is predicted answers directly without much of reasoning process. By step-by-step reasoning instructions added, accuracy increased to 80%.
 So i think the results support the lecture’s claims about Chain-of-Thought prompting. I noticed that the model performs much better when asked to reason through intermediate calculations than when asked to output a final answer immediately.
----
+
 
 ## 11. Which technique provided the best value in terms of accuracy gained per dollar? Include your calculations.
 
