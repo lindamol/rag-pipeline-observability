@@ -1,0 +1,7 @@
+.venv/
+.env
+memory_db/
+user_facts.json
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,4 +1,31 @@
-venv/
-.env
+
+# Python cache files
 __pycache__/
+**/__pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+**/.venv/
+venv/
+**/venv/
+
+# Environment / API key files
+.env
+**/.env
+
+# Chroma database / memory generated files
+memory_db/
+**/memory_db/
+chroma/
+**/chroma/
+user_facts.json
+**/user_facts.json
+
+# Mac system files
+.DS_Store
+
+# VS Code optional settings
+.vscode/
