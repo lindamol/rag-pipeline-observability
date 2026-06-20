@@ -1,0 +1,4 @@
+Prompt injection is an attack where malicious instructions are placed inside user
+input or retrieved documents. Direct injection happens when the user gives the
+malicious instruction. Indirect injection happens when the malicious instruction is
+inside external content retrieved by the agent.

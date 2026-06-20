@@ -1,0 +1,4 @@
+GPT-3 was released by OpenAI in 2020 and has 175 billion parameters. GPT models are
+left-to-right language models that generate text by predicting the next token.
+GPT-3 showed strong few-shot learning, where the model can perform tasks from only
+a few examples in the prompt.

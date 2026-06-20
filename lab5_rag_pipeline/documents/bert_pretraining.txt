@@ -1,0 +1,5 @@
+BERT, released by Google in 2018, stands for Bidirectional Encoder Representations
+from Transformers. It uses masked language modeling, where some words are hidden
+and the model learns to predict them. BERT also used next sentence prediction during
+pretraining. BERT is bidirectional, which means it can look at context from both
+left and right sides of a word.

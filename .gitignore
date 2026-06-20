@@ -1,4 +1,3 @@
-
 # Python cache files
 __pycache__/
 **/__pycache__/
@@ -16,16 +15,21 @@ venv/
 .env
 **/.env
 
-# Chroma database / memory generated files
+# Chroma database / generated vector DB files
+rag_db/
+**/rag_db/
 memory_db/
 **/memory_db/
 chroma/
 **/chroma/
-user_facts.json
-**/user_facts.json
+
+# Output files generated during runs
+outputs/
+**/outputs/
 
 # Mac system files
 .DS_Store
+**/.DS_Store
 
 # VS Code optional settings
 .vscode/

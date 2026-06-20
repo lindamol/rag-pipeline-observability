@@ -1,0 +1,4 @@
+LLM hallucination means the model generates information that is incorrect or not
+supported by the provided context. In RAG systems, hallucination can happen when
+retrieval fails or when the model ignores the retrieved context. Faithfulness
+evaluation checks whether claims in the answer are supported by the context.
