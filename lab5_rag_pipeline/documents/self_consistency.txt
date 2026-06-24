@@ -1,3 +1,0 @@
-Self-consistency is a decoding strategy for chain-of-thought prompting. Instead of
-using only one reasoning path, the model samples multiple reasoning paths and chooses
-the most common answer. This improves reasoning performance.

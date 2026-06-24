@@ -1,6 +1,0 @@
-The Transformer architecture, introduced by Vaswani et al. in 2017, changed natural
-language processing by using self-attention instead of recurrence or convolution.
-A Transformer contains encoder and decoder layers built from multi-head attention
-and feed-forward networks. Multi-head attention allows the model to focus on
-different parts of the input sequence at the same time. Positional encoding is added
-because attention alone does not understand word order.

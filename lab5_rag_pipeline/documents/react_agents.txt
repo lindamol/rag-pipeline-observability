@@ -1,4 +1,0 @@
-ReAct means Reasoning and Acting. It is a prompting method where an agent alternates
-between thoughts, actions, and observations. The agent thinks about what to do,
-calls a tool, and observes the result. This helps solve tasks that need external
-information or actions.

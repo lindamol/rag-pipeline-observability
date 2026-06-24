@@ -1,4 +1,0 @@
-Retrieval-Augmented Generation, or RAG, combines information retrieval with text
-generation. A retriever searches a document collection for relevant passages, and
-a generator uses those passages to answer the user's question. RAG helps reduce
-hallucination because answers can be grounded in retrieved context.

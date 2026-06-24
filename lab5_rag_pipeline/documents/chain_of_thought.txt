@@ -1,4 +1,0 @@
-Chain-of-thought prompting improves reasoning by asking the model to produce
-intermediate reasoning steps before the final answer. It is useful for arithmetic,
-commonsense, and symbolic reasoning tasks. Zero-shot chain-of-thought uses phrases
-like let's think step by step to encourage reasoning.

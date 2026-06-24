@@ -1,3 +1,0 @@
-Constitutional AI is an approach developed by Anthropic to train AI systems to be
-helpful, harmless, and honest. It uses a set of written principles called a
-constitution. The model critiques and revises its own answers using these principles.

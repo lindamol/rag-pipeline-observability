@@ -1,3 +1,0 @@
-Embedding models convert text into dense vectors. Texts with similar meanings should
-have similar vectors. Embeddings are used in semantic search, RAG, clustering,
-classification, and anomaly detection.

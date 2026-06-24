@@ -1,3 +1,0 @@
-Toolformer teaches language models to use external tools through self-supervised
-learning. The model learns when to call tools such as calculators, search engines,
-translation systems, and calendar tools.
