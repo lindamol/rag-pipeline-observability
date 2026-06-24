@@ -1,0 +1,4 @@
+pipeline_step,api_calls,input_tokens,output_tokens,total_tokens,total_cost_usd,avg_latency_seconds
+generation,10,5577,1505,7082,0.039306,3.2632800000000004
+faithfulness_eval,10,6977,3428,10405,0.024117,2.1554200000000003
+query_rewrite,10,878,442,1320,0.003088,1.03653

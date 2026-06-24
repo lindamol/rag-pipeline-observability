@@ -1,0 +1,199 @@
+(.venv) (base) lindamol@Lindamols-MacBook-Air rag_pipeline_observability % python demo.py
+======================================================================
+RAG Pipeline Demo with Cost and Latency Observability
+======================================================================
+Old observability logs cleared.
+SQLite log database: observability_logs.sqlite3
+
+----------------------------------------------------------------------
+Query 1: Who introduced the Transformer architecture and what year?
+[OBS LOG] step=query_rewrite model=claude-haiku-4-5-20251001 input=86 output=39 cost=$0.000281 latency=1.22s
+Raw rewrite response: ```json
+["Transformer architecture inventors and publication year", "when was the Transformer model first introduced", "Attention Is All You Need paper authors and date"]
+```
+
+Query variants: ['Who introduced the Transformer architecture and what year?', 'Transformer architecture inventors and publication year', 'when was the Transformer model first introduced', 'Attention Is All You Need paper authors and date']
+[OBS LOG] step=generation model=claude-sonnet-4-5 input=622 output=46 cost=$0.002556 latency=1.33s
+[OBS LOG] step=faithfulness_eval model=claude-haiku-4-5-20251001 input=658 output=121 cost=$0.001263 latency=1.05s
+  Chunks retrieved: 5
+  Faithfulness: 1.00 (faithful)
+  Answer preview: The Transformer architecture was introduced by Vaswani et al. in 2017 [Context 1].
+
+---
+**Sources:**
+[1] transformer_architecture.txt, chunk 0...
+
+----------------------------------------------------------------------
+Query 2: What is masked language modeling in BERT?
+[OBS LOG] step=query_rewrite model=claude-haiku-4-5-20251001 input=85 output=28 cost=$0.000225 latency=0.75s
+Raw rewrite response: ["masked language modeling BERT training", "how BERT predicts masked tokens", "BERT MLM objective function"]
+
+Query variants: ['What is masked language modeling in BERT?', 'masked language modeling BERT training', 'how BERT predicts masked tokens', 'BERT MLM objective function']
+[OBS LOG] step=generation model=claude-sonnet-4-5 input=587 output=137 cost=$0.003816 latency=2.73s
+[OBS LOG] step=faithfulness_eval model=claude-haiku-4-5-20251001 input=716 output=377 cost=$0.002601 latency=2.68s
+  Chunks retrieved: 5
+  Faithfulness: 1.00 (faithful)
+  Answer preview: Masked language modeling in BERT is a pretraining technique where some words are hidden and the model learns to predict them [Context 1]. This approach is part of BERT's training methodology, which al...
+
+----------------------------------------------------------------------
+Query 3: Compare BERT and GPT-3 in terms of their architecture and training approach.
+[OBS LOG] step=query_rewrite model=claude-haiku-4-5-20251001 input=94 output=71 cost=$0.000449 latency=1.04s
+Raw rewrite response: ```json
+[
+  "BERT vs GPT-3 architectural differences and training methods",
+  "how do BERT and GPT-3 differ in model design and pretraining",
+  "BERT bidirectional transformer versus GPT-3 autoregressive training approach"
+]
+```
+
+Query variants: ['Compare BERT and GPT-3 in terms of their architecture and training approach.', 'BERT vs GPT-3 architectural differences and training methods', 'how do BERT and GPT-3 differ in model design and pretraining', 'BERT bidirectional transformer versus GPT-3 autoregressive training approach']
+[OBS LOG] step=generation model=claude-sonnet-4-5 input=630 output=309 cost=$0.006525 latency=5.60s
+[OBS LOG] step=faithfulness_eval model=claude-haiku-4-5-20251001 input=921 output=645 cost=$0.004146 latency=3.41s
+  Chunks retrieved: 5
+  Faithfulness: 1.00 (faithful)
+  Answer preview: # Comparison of BERT and GPT-3
+
+## Architecture Differences
+
+**BERT** uses a **bidirectional architecture**, which means it can look at context from both left and right sides of a word [Context 1]. Th...
+
+----------------------------------------------------------------------
+Query 4: What prompting techniques improve LLM reasoning on math problems?
+[OBS LOG] step=query_rewrite model=claude-haiku-4-5-20251001 input=89 output=60 cost=$0.000389 latency=0.99s
+Raw rewrite response: ```json
+[
+  "mathematical problem-solving strategies for large language models",
+  "effective prompting methods to enhance LLM performance on mathematical tasks",
+  "chain-of-thought and reasoning techniques for improving LLM math accuracy"
+]
+```
+
+Query variants: ['What prompting techniques improve LLM reasoning on math problems?', 'mathematical problem-solving strategies for large language models', 'effective prompting methods to enhance LLM performance on mathematical tasks', 'chain-of-thought and reasoning techniques for improving LLM math accuracy']
+[OBS LOG] step=generation model=claude-sonnet-4-5 input=527 output=233 cost=$0.005076 latency=4.43s
+[OBS LOG] step=faithfulness_eval model=claude-haiku-4-5-20251001 input=747 output=452 cost=$0.003007 latency=2.33s
+  Chunks retrieved: 5
+  Faithfulness: 0.83 (partially_faithful)
+  Answer preview: Based on the provided context, two prompting techniques improve LLM reasoning on math problems:
+
+1. **Chain-of-thought prompting**: This technique improves reasoning by asking the model to produce int...
+
+----------------------------------------------------------------------
+Query 5: What are the key differences between parametric knowledge and retrieved knowledge in LLMs?
+[OBS LOG] step=query_rewrite model=claude-haiku-4-5-20251001 input=93 output=59 cost=$0.000388 latency=1.79s
+Raw rewrite response: ```json
+[
+  "parametric vs non-parametric knowledge in language models",
+  "knowledge stored in model weights versus external retrieval systems",
+  "how LLMs use training data memory compared to retrieval augmented generation"
+]
+```
+
+Query variants: ['What are the key differences between parametric knowledge and retrieved knowledge in LLMs?', 'parametric vs non-parametric knowledge in language models', 'knowledge stored in model weights versus external retrieval systems', 'how LLMs use training data memory compared to retrieval augmented generation']
+[OBS LOG] step=generation model=claude-sonnet-4-5 input=545 output=159 cost=$0.004020 latency=3.63s
+[OBS LOG] step=faithfulness_eval model=claude-haiku-4-5-20251001 input=685 output=411 cost=$0.002740 latency=2.51s
+  Chunks retrieved: 5
+  Faithfulness: 1.00 (faithful)
+  Answer preview: The provided context does not cover the key differences between parametric knowledge and retrieved knowledge in LLMs.
+
+While the context discusses Retrieval-Augmented Generation (RAG), which combines ...
+
+----------------------------------------------------------------------
+Query 6: Which papers from this corpus deal with aligning LLMs with human values?
+[OBS LOG] step=query_rewrite model=claude-haiku-4-5-20251001 input=92 output=53 cost=$0.000357 latency=1.07s
+Raw rewrite response: ```json
+[
+  "human value alignment in large language models",
+  "RLHF and preference learning for LLM safety",
+  "constitutional AI and value-based LLM training"
+]
+```
+
+Query variants: ['Which papers from this corpus deal with aligning LLMs with human values?', 'human value alignment in large language models', 'RLHF and preference learning for LLM safety', 'constitutional AI and value-based LLM training']
+[OBS LOG] step=generation model=claude-sonnet-4-5 input=527 output=162 cost=$0.004011 latency=2.58s
+[OBS LOG] step=faithfulness_eval model=claude-haiku-4-5-20251001 input=674 output=322 cost=$0.002284 latency=1.80s
+  Chunks retrieved: 5
+  Faithfulness: 1.00 (faithful)
+  Answer preview: Based on the provided context passages, two approaches deal with aligning LLMs with human values:
+
+1. **Constitutional AI** - This is an approach developed by Anthropic to train AI systems to be helpf...
+
+----------------------------------------------------------------------
+Query 7: What is the latest iPhone model?
+[OBS LOG] step=query_rewrite model=claude-haiku-4-5-20251001 input=83 output=22 cost=$0.000193 latency=0.72s
+Raw rewrite response: ["latest iPhone model 2024", "newest iPhone release", "current iPhone flagship device"]
+
+Query variants: ['What is the latest iPhone model?', 'latest iPhone model 2024', 'newest iPhone release', 'current iPhone flagship device']
+[OBS LOG] step=generation model=claude-sonnet-4-5 input=613 output=71 cost=$0.002904 latency=2.17s
+[OBS LOG] step=faithfulness_eval model=claude-haiku-4-5-20251001 input=677 output=329 cost=$0.002322 latency=2.04s
+  Chunks retrieved: 5
+  Faithfulness: 1.00 (faithful)
+  Answer preview: The provided context does not cover information about iPhone models. The context passages contain information about language models (GPT-3, BERT, Toolformer), the Transformer architecture, and Constit...
+
+----------------------------------------------------------------------
+Query 8: How many parameters does GPT-3 have?
+[OBS LOG] step=query_rewrite model=claude-haiku-4-5-20251001 input=87 output=35 cost=$0.000262 latency=0.79s
+Raw rewrite response: ["GPT-3 model parameter count", "total number of parameters in GPT-3", "GPT-3 175 billion parameters"]
+
+Query variants: ['How many parameters does GPT-3 have?', 'GPT-3 model parameter count', 'total number of parameters in GPT-3', 'GPT-3 175 billion parameters']
+[OBS LOG] step=generation model=claude-sonnet-4-5 input=551 output=37 cost=$0.002208 latency=1.30s
+[OBS LOG] step=faithfulness_eval model=claude-haiku-4-5-20251001 input=579 output=102 cost=$0.001089 latency=1.51s
+  Chunks retrieved: 5
+  Faithfulness: 1.00 (faithful)
+  Answer preview: GPT-3 has 175 billion parameters [Context 1].
+
+**Sources:**
+[1] gpt_scaling.txt, chunk 0...
+
+----------------------------------------------------------------------
+Query 9: Explain prompt injection with an example.
+[OBS LOG] step=query_rewrite model=claude-haiku-4-5-20251001 input=84 output=26 cost=$0.000214 latency=0.89s
+Raw rewrite response: ["prompt injection attacks examples", "how to inject prompts into AI models", "prompt injection security vulnerabilities"]
+
+Query variants: ['Explain prompt injection with an example.', 'prompt injection attacks examples', 'how to inject prompts into AI models', 'prompt injection security vulnerabilities']
+[OBS LOG] step=generation model=claude-sonnet-4-5 input=513 output=270 cost=$0.005589 latency=6.58s
+[OBS LOG] step=faithfulness_eval model=claude-haiku-4-5-20251001 input=775 output=418 cost=$0.002865 latency=2.24s
+  Chunks retrieved: 5
+  Faithfulness: 0.67 (partially_faithful)
+  Answer preview: Prompt injection is an attack where malicious instructions are placed inside user input or retrieved documents [Context 1]. There are two types of prompt injection [Context 1]:
+
+1. **Direct injection*...
+
+----------------------------------------------------------------------
+Query 10: What evaluation metrics exist for RAG systems?
+[OBS LOG] step=query_rewrite model=claude-haiku-4-5-20251001 input=85 output=49 cost=$0.000330 latency=1.11s
+Raw rewrite response: ```json
+[
+  "how to measure RAG system performance and quality",
+  "RAG retrieval augmented generation evaluation methods",
+  "metrics for assessing RAG pipeline effectiveness"
+]
+```
+
+Query variants: ['What evaluation metrics exist for RAG systems?', 'how to measure RAG system performance and quality', 'RAG retrieval augmented generation evaluation methods', 'metrics for assessing RAG pipeline effectiveness']
+[OBS LOG] step=generation model=claude-sonnet-4-5 input=462 output=81 cost=$0.002601 latency=2.28s
+[OBS LOG] step=faithfulness_eval model=claude-haiku-4-5-20251001 input=545 output=251 cost=$0.001800 latency=1.98s
+  Chunks retrieved: 4
+  Faithfulness: 0.67 (partially_faithful)
+  Answer preview: The provided context does not cover evaluation metrics for RAG systems.
+
+While the context mentions that "faithfulness evaluation checks whether claims in the answer are supported by the context" [Con...
+
+Overall average faithfulness: 0.92
+
+======================================================================
+OBSERVABILITY SUMMARY
+======================================================================
+Total API calls logged: 30
+Total estimated cost: $0.066511
+Average API latency: 2.15 seconds
+
+Cost by pipeline step:
+- generation: calls=10, input_tokens=5577, output_tokens=1505, cost=$0.039306, avg_latency=3.26s
+- faithfulness_eval: calls=10, input_tokens=6977, output_tokens=3428, cost=$0.024117, avg_latency=2.16s
+- query_rewrite: calls=10, input_tokens=878, output_tokens=442, cost=$0.003088, avg_latency=1.04s
+
+Most expensive pipeline step: generation
+
+Saved demo results to outputs/demo_results.json
+API call logs saved to observability_logs.sqlite3
+(.venv) (base) lindamol@Lindamols-MacBook-Air rag_pipeline_observability % 

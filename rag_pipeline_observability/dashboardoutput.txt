@@ -1,0 +1,38 @@
+(.venv) (base) lindamol@Lindamols-MacBook-Air rag_pipeline_observability % python dashboard.py
+Matplotlib is building the font cache; this may take a moment.
+======================================================================
+RAG OBSERVABILITY DASHBOARD SUMMARY
+======================================================================
+Total API calls: 30
+Total input tokens: 13432
+Total output tokens: 5375
+Total estimated cost: $0.066511
+Average latency: 2.15 seconds
+
+Cost by pipeline step:
+    pipeline_step  api_calls  input_tokens  output_tokens  total_cost_usd  avg_latency_seconds
+       generation         10          5577           1505        0.039306              3.26328
+faithfulness_eval         10          6977           3428        0.024117              2.15542
+    query_rewrite         10           878            442        0.003088              1.03653
+
+Top 5 most expensive queries:
+                                          query_short  api_calls  total_cost_usd  avg_latency_seconds
+Compare BERT and GPT-3 in terms of their architect...          3        0.011120             3.348600
+            Explain prompt injection with an example.          3        0.008668             3.237833
+What prompting techniques improve LLM reasoning on...          3        0.008472             2.585567
+What are the key differences between parametric kn...          3        0.007148             2.639033
+Which papers from this corpus deal with aligning L...          3        0.006652             1.817100
+
+Most expensive pipeline step: generation
+
+Saving CSV files...
+Saved: dashboard_outputs/api_call_logs.csv
+Saved: dashboard_outputs/cost_latency_by_step.csv
+Saved: dashboard_outputs/cost_latency_by_query.csv
+
+Creating dashboard charts...
+Saved: dashboard_outputs/per_query_cost_breakdown.png
+Saved: dashboard_outputs/cost_by_pipeline_step.png
+Saved: dashboard_outputs/latency_distribution.png
+
+Dashboard charts and CSV files saved in dashboard_outputs folder.

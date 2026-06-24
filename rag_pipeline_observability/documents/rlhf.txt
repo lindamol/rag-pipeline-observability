@@ -1,0 +1,4 @@
+Reinforcement Learning from Human Feedback, or RLHF, aligns language models with
+human preferences. The process usually includes supervised fine-tuning, training a
+reward model from human preference data, and optimizing the model using reinforcement
+learning.

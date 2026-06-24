@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+
+# Secrets
+.env
+
+# macOS
+.DS_Store
+
+# Database backups
+*.sqlite3-journal
+
+# VS Code
+.vscode/AI_usage.md

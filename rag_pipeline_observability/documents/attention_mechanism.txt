@@ -1,0 +1,4 @@
+The attention mechanism computes a weighted sum of values based on the similarity
+between queries and keys. Self-attention allows each token to attend to other tokens
+in the same sequence. Multi-head attention uses several attention heads so the model
+can learn different relationships in the text.
